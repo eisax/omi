@@ -11,6 +11,8 @@ from routers import workflow, chat, firmware, plugins, memories_deprecated, tran
 
 from utils.other.timeout import TimeoutMiddleware
 
+import utils.transport
+import utils.session
 if os.environ.get('SERVICE_ACCOUNT_JSON'):
     service_account_info = json.loads(os.environ["SERVICE_ACCOUNT_JSON"])
     credentials = firebase_admin.credentials.Certificate(service_account_info)
