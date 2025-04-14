@@ -1,5 +1,4 @@
 *.env
-.env*
 *__pycache__/
 *venv/
 libraries/
@@ -25,7 +24,6 @@ build/
 dist/
 .build/
 .swiftpm/
-.vscode
 
 # Android specific
 **/android/**/build/
@@ -113,7 +111,6 @@ src/recordings
 **/step-versions/
 
 # vscode configuration
-/.vscode/
 !app/.vscode/launch.json
 !.vscode/extensions.json
 
@@ -183,3 +180,4 @@ web-report/
 .aider*
 
 lefthook.yml
+config.bat
